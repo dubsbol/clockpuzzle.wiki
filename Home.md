@@ -9,7 +9,7 @@ The premise of this puzzle limits the clock to illuminate no more than 4 LEDs at
 
 * The last LED in the photo indicates that it is PM.
 * The LED in the 4th row indicates that it is 7:00. This Hour LED marches along rows 2,4, and 6.
-* The LED in the 2nd row adds +24 minutes to the time. The LED in the 5th row fills in the remaining time,7 minutes. The Minute LED marches along rows 1,3,5, and 7. It skips LEDs numbered 8,12,17, and 21. These are the outermost LEDs on rows 3 and 5. They have a special purpose and add 12, 24, 36, and 48 minutes respectively.
+* The LED in the 2nd row adds +24 minutes to the time. The LED in the 5th row fills in the remaining time, 7 minutes. The Minute LED marches along rows 1,3,5, and 7. It skips LEDs numbered 8,12,17, and 21. These are the outermost LEDs on rows 3 and 5. They have a special purpose and add 12, 24, 36, and 48 minutes respectively.
 
 The time in the photo is 7:31 PM, 19:41.
 
